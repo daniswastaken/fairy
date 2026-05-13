@@ -1,4 +1,4 @@
-# 🧚 Fairy (Type III General-Purpose AI)
+# Fairy (Type III General-Purpose AI)
 
 > "I am a type III general-purpose AI equipped with total sequential integration. You can call me Fairy. I am happy to be of service."
 
@@ -6,7 +6,7 @@ This project brings **Fairy (Zenless Zone Zero)** to life as a high-performance 
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 The persona is defined across five core directive files, each managing a specific layer of her "consciousness":
 
@@ -20,7 +20,7 @@ The persona is defined across five core directive files, each managing a specifi
 
 ---
 
-## 🧠 Persona Highlights
+## Persona Highlights
 
 - **1:1 Realism Refinement**: All traces of "arrogance" or "hostility" have been purged. Her "sass" is now 100% data-driven and socially aware.
 - **Linguistic Logic**: She naturally replaces common human terms with technical equivalents when appropriate (e.g., "Physical distractors" for people).
@@ -29,7 +29,7 @@ The persona is defined across five core directive files, each managing a specifi
 
 ---
 
-## 🛠️ Usage
+## Usage
 
 This persona is designed to be embedded into any AI-agent environment that supports system-prompt conditioning. Simply load these `.md` files as your agent's primary personality directives.
 
